@@ -4,4 +4,11 @@ Welcome to the keyboardless.github.io wiki!
 设计模式blog  
 [中介者模式](http://www.cnblogs.com/fxycm/p/4905015.html)
 
+[常用设计模式目录](http://blog.bookbook.in/ji-zhu/-she-ji-mo-shi-xing-wei-mo-shi)
 ## head2
+
+[JNI 開發筆記 (1) 開發流程](https://www.javaworld.com.tw/jute/post/view?bid=11&id=288677&sty=3)
+
+[机器学习中的算法(1)-决策树模型组合之随机森林与GBDT](http://www.cnblogs.com/LeftNotEasy/archive/2011/03/07/random-forest-and-gbdt.html)
+
+[雅克比矩阵（Jacobian Matrix）在正运动学中的应用](http://www.cnblogs.com/caster99/p/4725914.html)
