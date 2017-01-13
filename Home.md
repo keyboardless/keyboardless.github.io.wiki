@@ -12,3 +12,9 @@ Welcome to the keyboardless.github.io wiki!
 [机器学习中的算法(1)-决策树模型组合之随机森林与GBDT](http://www.cnblogs.com/LeftNotEasy/archive/2011/03/07/random-forest-and-gbdt.html)
 
 [雅克比矩阵（Jacobian Matrix）在正运动学中的应用](http://www.cnblogs.com/caster99/p/4725914.html)
+
+[SWING DOCUMENT](http://www.swig.org/Doc1.3/Introduction.html)
+
+[CMake学习小记](http://www.thinkingyu.com/projects/CMAKE/)
+
+[Amazon Alexa on raspberry Pi](https://github.com/alexa/alexa-avs-sample-app/wiki/Raspberry-Pi)
