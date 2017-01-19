@@ -18,3 +18,5 @@ Welcome to the keyboardless.github.io wiki!
 [CMake学习小记](http://www.thinkingyu.com/projects/CMAKE/)
 
 [Amazon Alexa on raspberry Pi](https://github.com/alexa/alexa-avs-sample-app/wiki/Raspberry-Pi)
+
+[一哥们整理的slam相关paper](https://github.com/liulinbo/slam)
