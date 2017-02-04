@@ -26,3 +26,5 @@ Welcome to the keyboardless.github.io wiki!
 [dokuwiki 中文](https://www.dokuwiki.org/zh:pagename#dokuwiki__top)
 
 [白藜芦醇 怀孕](http://baby.sina.com.cn/health/14/2809/2014-09-28/1230279294.shtml)
+
+[CMake如何查找链接库  cmake find module](http://www.yeolar.com/note/2014/12/16/cmake-how-to-find-libraries/)
