@@ -30,3 +30,5 @@ Welcome to the keyboardless.github.io wiki!
 [CMake如何查找链接库  cmake find module](http://www.yeolar.com/note/2014/12/16/cmake-how-to-find-libraries/)
 
 [视觉slam学习资料](http://blog.csdn.net/u012700322/article/details/51964983)
+
+[Installing OpenCV 3.0.0 on Ubuntu 14.04](http://rodrigoberriel.com/2014/10/installing-opencv-3-0-0-on-ubuntu-14-04/)
