@@ -34,3 +34,5 @@ Welcome to the keyboardless.github.io wiki!
 [Installing OpenCV 3.0.0 on Ubuntu 14.04](http://rodrigoberriel.com/2014/10/installing-opencv-3-0-0-on-ubuntu-14-04/)
 
 [visual and inertial 苏黎世联邦](https://www.ifi.uzh.ch/en/rpg/research/research_vo.html)
+
+[qt camke](https://wiki.qt.io/Using_CMake_build_system)
