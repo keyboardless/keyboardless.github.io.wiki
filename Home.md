@@ -36,3 +36,5 @@ Welcome to the keyboardless.github.io wiki!
 [visual and inertial 苏黎世联邦](https://www.ifi.uzh.ch/en/rpg/research/research_vo.html)
 
 [qt camke](https://wiki.qt.io/Using_CMake_build_system)
+
+[taobao Nginx 原理的一篇长文](http://tengine.taobao.org/book/chapter_02.html)
