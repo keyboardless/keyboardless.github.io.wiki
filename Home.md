@@ -38,3 +38,5 @@ Welcome to the keyboardless.github.io wiki!
 [qt camke](https://wiki.qt.io/Using_CMake_build_system)
 
 [taobao Nginx 原理的一篇长文](http://tengine.taobao.org/book/chapter_02.html)
+
+[樹莓派 OpenELEC（XBMC/Kodi）加入中文節目套件，觀看土豆網與優酷等影片](https://blog.gtwang.org/iot/openelec-xbmc-kodi-chinese-addons/)
