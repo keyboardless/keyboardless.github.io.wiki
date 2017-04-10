@@ -40,3 +40,6 @@ Welcome to the keyboardless.github.io wiki!
 [taobao Nginx 原理的一篇长文](http://tengine.taobao.org/book/chapter_02.html)
 
 [樹莓派 OpenELEC（XBMC/Kodi）加入中文節目套件，觀看土豆網與優酷等影片](https://blog.gtwang.org/iot/openelec-xbmc-kodi-chinese-addons/)
+
+[知乎：有哪些比较优秀的AR开源项目，或者SDK？](https://www.zhihu.com/question/36789791)
+这上面有介绍几个开源项目可以看下
