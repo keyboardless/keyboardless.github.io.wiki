@@ -43,3 +43,5 @@ Welcome to the keyboardless.github.io wiki!
 
 [知乎：有哪些比较优秀的AR开源项目，或者SDK？](https://www.zhihu.com/question/36789791)
 这上面有介绍几个开源项目可以看下
+
+[http 协议的一个介绍](https://developer.mozilla.org/zh-CN/docs/Web/HTTP)
