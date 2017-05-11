@@ -49,3 +49,5 @@ Welcome to the keyboardless.github.io wiki!
 [http 协议的一个介绍](https://developer.mozilla.org/zh-CN/docs/Web/HTTP)
 
 [Java新手如何学习Spring、Struts、Hibernate三大框架？ 知乎上的一个帖子](https://www.zhihu.com/question/21142149)
+
+[tomcat 远程部署](http://blog.csdn.net/tianjun2012/article/details/52795202)
