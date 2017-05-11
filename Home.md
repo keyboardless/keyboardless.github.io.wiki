@@ -21,6 +21,8 @@ Welcome to the keyboardless.github.io wiki!
 
 [一哥们整理的slam相关paper](https://github.com/liulinbo/slam)
 
+[中文版的 openslam org](http://www.slamcn.org/index.php/%E9%A6%96%E9%A1%B5)
+
 [c语言中宏的应用： 宏定义的黑魔法 - 宏菜鸟起飞手册](https://onevcat.com/2014/01/black-magic-in-macro/)
 
 [dokuwiki 中文](https://www.dokuwiki.org/zh:pagename#dokuwiki__top)
