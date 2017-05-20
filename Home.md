@@ -51,3 +51,5 @@ Welcome to the keyboardless.github.io wiki!
 [Java新手如何学习Spring、Struts、Hibernate三大框架？ 知乎上的一个帖子](https://www.zhihu.com/question/21142149)
 
 [tomcat 远程部署](http://blog.csdn.net/tianjun2012/article/details/52795202)
+
+[腾讯云服务器centos 6.5（jdk+tomcat+vsftp）、腾讯mysql数据库 及 tomcat自启动 配置教程](http://www.cnblogs.com/NeilLing/p/4539462.html)
