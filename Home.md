@@ -55,3 +55,4 @@ Welcome to the keyboardless.github.io wiki!
 [腾讯云服务器centos 6.5（jdk+tomcat+vsftp）、腾讯mysql数据库 及 tomcat自启动 配置教程](http://www.cnblogs.com/NeilLing/p/4539462.html)
 
 [树莓派 红外遥控模块](http://ukonline2000.com/?p=296)
+[树莓派的红外遥控](http://blog.csdn.net/cqbamboo/article/details/37959103)
